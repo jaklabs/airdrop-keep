@@ -69,5 +69,6 @@ transfer share it. `airdrop-keep.sh` filters on `sharingd`, groups by that times
 - Part of `~/claude-server` — see root map in `../CLAUDE.md`. Git → **PUBLIC** `jaklabs/airdrop-keep`
   (open-sourced 2026-08-28 as a dev-tip / Apple-Feedback proof-of-concept + FDE-portfolio piece).
   Keep it secret-free — it's public.
-- Stdlib/bash only, no deps. Never moves or deletes user files — links only.
+- Stdlib/bash only, no deps. The AirDrop side never moves or deletes user files — links only.
+  `messages-keep.sh` is the one exception: it MOVES (never deletes), dry run by default, ledgered (above).
 - Commit trailer: `Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>`.
